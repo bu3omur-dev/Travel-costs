@@ -20,6 +20,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "owner": "bu3omur",
+    "extra": {
+      "eas": {
+        "projectId": "b4ce70aa-386e-46e2-b196-0e1df0f40e10"
+      }
     }
   }
 }
